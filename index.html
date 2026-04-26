@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>星渊塔罗 · 今日运势</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="nebula"></div>
+  <div class="stars stars-a"></div>
+  <div class="stars stars-b"></div>
+  <div class="orbs orb-a"></div>
+  <div class="orbs orb-b"></div>
+
+  <main class="app">
+    <header class="hero">
+      <p class="subtitle">Mystic Oracle</p>
+      <h1>星渊塔罗 · 今日运势</h1>
+      <p class="tip">正式塔罗共 78 张（22 大阿卡纳 + 56 小阿卡纳），可选 3 / 5 / 10 张牌阵</p>
+      <div class="chip-row">
+        <span class="chip">神秘学占卜</span>
+        <span class="chip">完整 78 张牌</span>
+        <span class="chip">动态星空</span>
+      </div>
+    </header>
+
+    <section class="spread" id="spread"></section>
+
+    <section class="controls">
+      <select id="spreadSize" class="select">
+        <option value="3">三张牌（过去/现在/未来）</option>
+        <option value="5">五张牌（现状/挑战/建议）</option>
+        <option value="10">十张牌（凯尔特十字简化）</option>
+      </select>
+      <button id="drawBtn" class="btn btn-primary">开始占卜</button>
+      <button id="resetBtn" class="btn btn-ghost">重新洗牌</button>
+    </section>
+
+    <section class="result" id="result">
+      <h2>你的运势解读</h2>
+      <p class="placeholder">抽牌后将显示命运指引...</p>
+    </section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
